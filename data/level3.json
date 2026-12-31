@@ -1,0 +1,52 @@
+{
+  "pasangan": [
+    {
+      "id": "r1",
+      "situasi": "Sebelum rapat dimulai",
+      "tindakan": "Cek kamera, mikrofon, dan koneksi internet",
+      "penjelasan": "Persiapan kecil membuat rapat dimulai tepat waktu tanpa gangguan teknis.",
+      "label_situasi": "Sebelum rapat",
+      "label_tindakan": "Cek perangkat"
+    },
+    {
+      "id": "r2",
+      "situasi": "Orang lain sedang berbicara",
+      "tindakan": "Matikan mikrofon",
+      "penjelasan": "Suara dari tempatmu bisa mengganggu orang yang sedang berbicara.",
+      "label_situasi": "Orang bicara",
+      "label_tindakan": "Mute"
+    },
+    {
+      "id": "r3",
+      "situasi": "Ingin bertanya atau menanggapi",
+      "tindakan": "Pakai fitur angkat tangan atau tulis di kolom chat",
+      "penjelasan": "Pembicara bisa memberi giliran tanpa terpotong.",
+      "label_situasi": "Ingin bertanya",
+      "label_tindakan": "Angkat tangan"
+    },
+    {
+      "id": "r4",
+      "situasi": "Terpaksa datang terlambat",
+      "tindakan": "Kabari penyelenggara lebih dulu",
+      "penjelasan": "Penyelenggara jadi tahu kamu akan bergabung dan tidak menunggu.",
+      "label_situasi": "Terlambat",
+      "label_tindakan": "Kabari dulu"
+    },
+    {
+      "id": "r5",
+      "situasi": "Kamera dinyalakan",
+      "tindakan": "Berpakaian rapi dan pilih latar yang tidak mengganggu",
+      "penjelasan": "Rapat daring tetap rapat kerja, jadi penampilan ikut dinilai.",
+      "label_situasi": "Kamera nyala",
+      "label_tindakan": "Rapi"
+    },
+    {
+      "id": "r6",
+      "situasi": "Rapat selesai",
+      "tindakan": "Catat tindak lanjut dan kirim ringkasan jika diminta",
+      "penjelasan": "Catatan tindak lanjut memastikan hasil rapat dikerjakan.",
+      "label_situasi": "Rapat selesai",
+      "label_tindakan": "Catat"
+    }
+  ]
+}

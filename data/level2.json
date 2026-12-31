@@ -1,0 +1,137 @@
+{
+  "kolom": [
+    "Subjek",
+    "Salam pembuka",
+    "Isi",
+    "Lampiran",
+    "Penutup",
+    "Tanda tangan",
+    "Tempat Sampah"
+  ],
+  "email": [
+    {
+      "id": "email1",
+      "kartu": [
+        {
+          "id": "e1",
+          "teks": "PENTING!!! baca ya pak",
+          "kolom": "Tempat Sampah",
+          "alasan": "Subjek harus menjelaskan isi email, bukan memaksa dibaca."
+        },
+        {
+          "id": "e2",
+          "teks": "Laporan Rekap Data Pelanggan Minggu Kedua Januari",
+          "kolom": "Subjek",
+          "alasan": "Subjek yang jelas membuat email mudah dicari."
+        },
+        {
+          "id": "e3",
+          "teks": "Hai Pak Wira",
+          "kolom": "Tempat Sampah",
+          "alasan": "Untuk manajer, pakai salam yang lebih resmi."
+        },
+        {
+          "id": "e4",
+          "teks": "Yth. Pak Wira,",
+          "kolom": "Salam pembuka",
+          "alasan": "Salam resmi cocok untuk atasan yang belum kamu kenal dekat."
+        },
+        {
+          "id": "e5",
+          "teks": "Bersama email ini, saya kirimkan rekap data pelanggan minggu kedua Januari sesuai arahan Mbak Sekar.",
+          "kolom": "Isi",
+          "alasan": "Isi langsung menyebut apa yang dikirim dan atas arahan siapa."
+        },
+        {
+          "id": "e6",
+          "teks": "file final fix revisi2 (1).xlsx",
+          "kolom": "Tempat Sampah",
+          "alasan": "Nama berkas seperti ini membingungkan penerima."
+        },
+        {
+          "id": "e7",
+          "teks": "Rekap_Pelanggan_Minggu2_Januari.xlsx",
+          "kolom": "Lampiran",
+          "alasan": "Nama berkas yang jelas menjelaskan isinya."
+        },
+        {
+          "id": "e8",
+          "teks": "Ditunggu balasannya ASAP ya, Pak",
+          "kolom": "Tempat Sampah",
+          "alasan": "Kalimat ini memaksa manajer membalas cepat."
+        },
+        {
+          "id": "e9",
+          "teks": "Jika ada bagian yang perlu diperbaiki, saya siap merevisinya. Terima kasih, Pak.",
+          "kolom": "Penutup",
+          "alasan": "Penutup yang sopan menawarkan tindak lanjut."
+        },
+        {
+          "id": "e10",
+          "teks": "Salam, [nama], Peserta Magang Tim Operasional",
+          "kolom": "Tanda tangan",
+          "alasan": "Tanda tangan menyebut nama dan peranmu."
+        }
+      ]
+    },
+    {
+      "id": "email2",
+      "kartu": [
+        {
+          "id": "f1",
+          "teks": "izin",
+          "kolom": "Tempat Sampah",
+          "alasan": "Subjek terlalu singkat. Penerima tidak tahu izin apa dan kapan."
+        },
+        {
+          "id": "f2",
+          "teks": "Izin Tidak Masuk Kerja Hari Ini karena Sakit",
+          "kolom": "Subjek",
+          "alasan": "Subjek menyebut keperluan, waktu, dan alasan."
+        },
+        {
+          "id": "f3",
+          "teks": "Mbak, maaf ganggu",
+          "kolom": "Tempat Sampah",
+          "alasan": "Sapaan ini terlalu santai untuk email izin."
+        },
+        {
+          "id": "f4",
+          "teks": "Selamat pagi, Mbak Sekar,",
+          "kolom": "Salam pembuka",
+          "alasan": "Salam yang sopan dan menyebut nama penerima."
+        },
+        {
+          "id": "f5",
+          "teks": "Saya nggak enak badan, nanti dikabarin lagi aja ya",
+          "kolom": "Tempat Sampah",
+          "alasan": "Isinya tidak jelas dan tidak menyebut kelanjutan tugas."
+        },
+        {
+          "id": "f6",
+          "teks": "Saya izin tidak masuk hari ini karena demam. Tugas rekap data sudah saya serahkan ke Bayu dan bisa dilanjutkan besok.",
+          "kolom": "Isi",
+          "alasan": "Isi menyebut alasan dan siapa yang melanjutkan tugas."
+        },
+        {
+          "id": "f7",
+          "teks": "Surat_Keterangan_Dokter.pdf",
+          "kolom": "Lampiran",
+          "alasan": "Bukti izin sakit dilampirkan dengan nama berkas yang jelas."
+        },
+        {
+          "id": "f8",
+          "teks": "Terima kasih atas pengertiannya, Mbak.",
+          "kolom": "Penutup",
+          "alasan": "Penutup singkat dan sopan."
+        },
+        {
+          "id": "f9",
+          "teks": "Salam, [nama], Peserta Magang Tim Operasional",
+          "kolom": "Tanda tangan",
+          "alasan": "Tanda tangan menyebut nama dan peranmu."
+        }
+      ]
+    }
+  ]
+}

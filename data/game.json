@@ -1,0 +1,146 @@
+{
+  "judul": "Kantor Piksel",
+  "subjudul": "Minggu Pertama Magang",
+  "pembukaan": [
+    "Senin pagi. Hari pertama magang di Studio Arunika.",
+    "Halo, [nama]! Saya Sekar, pembimbingmu. Jumat sore kita evaluasi minggu pertamamu, ya.",
+    "Minggu ini ada tiga tugas: chat tim, email, dan rapat daring. Kerja rapi itu termasuk cara kamu berkomunikasi."
+  ],
+  "denah": {
+    "petunjuk": [
+      "Mulai dari Meja Tim. Cek dulu grup chat tim kita.",
+      "Hari ini Rabu. Ada laporan yang harus kamu kirim ke Pak Wira.",
+      "Jumat! Ikut rapat daring tim dulu, ya. Sorenya kita evaluasi.",
+      "Semua tugas selesai. Area bisa diulang."
+    ]
+  },
+  "level": [
+    {
+      "nama": "Meja Tim",
+      "hari": "Senin",
+      "tugas": "Balas 6 situasi chat tim",
+      "target_detik": 180,
+      "briefing": [
+        {
+          "tokoh": "Mbak Sekar",
+          "teks": "Kamu sudah masuk grup Tim Operasional. Hari ini, balas chat tim dengan tepat, ya."
+        },
+        {
+          "tokoh": "Mbak Sekar",
+          "teks": "Intern sebelumnya sering balas pakai stiker beruntun atau kirim P berkali-kali. Itu bikin tim bingung."
+        },
+        {
+          "tokoh": "Bayu",
+          "teks": "Ah, grup kerja kan sama aja kayak grup teman. Iya, kan?"
+        }
+      ],
+      "cara_main": "Baca situasi, lalu pilih 1 dari 3 kartu (atau tekan 1, 2, 3). Benar +100.",
+      "lencana": {
+        "nama": "Chat Santun",
+        "syarat": "minimal 5 dari 6 situasi benar pada percobaan pertama",
+        "batas": 5
+      },
+      "ucapan_hasil": [
+        "Chat kamu rapi dan tepat waktu. Tim pasti nyaman bekerja denganmu.",
+        "Sudah bagus. Perhatikan lagi kapan dan bagaimana kamu membalas.",
+        "Ingat, grup kerja bukan grup teman. Coba ulangi supaya lebih percaya diri."
+      ]
+    },
+    {
+      "nama": "Pojok Email",
+      "hari": "Rabu",
+      "tugas": "Susun 2 email kerja",
+      "target_detik": 180,
+      "briefing": [
+        {
+          "tokoh": "Mbak Sekar",
+          "teks": "Hari ini kirim laporan mingguan ke Pak Wira. Setelah itu, latihan menulis email izin, ya."
+        },
+        {
+          "tokoh": "Mbak Sekar",
+          "teks": "Email tanpa subjek dan lampiran bernama aneh bikin manajer bingung. Susun bagian demi bagian."
+        },
+        {
+          "tokoh": "Bayu",
+          "teks": "Aku biasanya cuma tulis PENTING!!! di subjek. Pasti langsung dibaca, kan?"
+        }
+      ],
+      "cara_main": "Seret kartu ke bagian email yang tepat, atau ke Tempat Sampah. Bisa juga ketuk kartu lalu kolom, atau tekan 1–7. Benar +100.",
+      "lencana": {
+        "nama": "Email Rapi",
+        "syarat": "total kesalahan di dua email paling banyak 2",
+        "batas": 2
+      },
+      "ucapan_hasil": [
+        "Email kamu lengkap dan sopan. Pak Wira pasti senang membacanya.",
+        "Hampir rapi. Cek lagi subjek dan nama lampiranmu.",
+        "Masih ada bagian yang tertukar. Ulangi pelan-pelan, satu bagian demi satu bagian."
+      ]
+    },
+    {
+      "nama": "Ruang Rapat",
+      "hari": "Jumat",
+      "tugas": "Cocokkan 6 pasang kartu rapat daring",
+      "target_detik": 120,
+      "briefing": [
+        {
+          "tokoh": "Mbak Sekar",
+          "teks": "Jumat ini ada rapat daring tim. Sebelum ikut, cocokkan dulu situasi rapat dengan tindakan yang tepat."
+        },
+        {
+          "tokoh": "Mbak Sekar",
+          "teks": "Minggu lalu ada yang lupa mematikan mikrofon. Suara blender-nya terdengar satu rapat."
+        },
+        {
+          "tokoh": "Bayu",
+          "teks": "Rapat daring kan bisa sambil rebahan. Kamera mati aja, beres."
+        }
+      ],
+      "cara_main": "Buka dua kartu. Cocokkan situasi dengan tindakan yang tepat. Pasangan benar +100.",
+      "lencana": {
+        "nama": "Rapat Tertib",
+        "syarat": "semua pasangan ditemukan dengan paling banyak 10 kali membuka pasangan kartu",
+        "batas": 10
+      },
+      "ucapan_hasil": [
+        "Kamu siap ikut rapat daring dengan tertib. Ayo, kita evaluasi sore ini.",
+        "Sudah paham etikanya. Ulangi kalau mau lebih cepat mengingat kartunya.",
+        "Masih ada yang tertukar. Coba ulangi sebelum evaluasi."
+      ]
+    }
+  ],
+  "skor": {
+    "benar": 100,
+    "bonus_beruntun": 50,
+    "kelipatan": 3,
+    "petunjuk": -30,
+    "maks_petunjuk": 2,
+    "bonus_target_waktu": 100
+  },
+  "penutup": {
+    "narasi": "Jumat sore. Waktunya evaluasi minggu pertama bersama Mbak Sekar.",
+    "janji_bayu": "Minggu depan aku baca dulu sebelum kirim. Stikernya buat grup teman aja."
+  },
+  "gelar": [
+    {
+      "lencana": "2 atau 3",
+      "gelar": "Intern Profesional",
+      "pesan": "Cara kamu berkomunikasi membuat tim nyaman bekerja denganmu. Pertahankan, ya."
+    },
+    {
+      "lencana": "1",
+      "gelar": "Intern Berkembang",
+      "pesan": "Kerjamu sudah jalan. Sekarang rapikan juga cara kamu mengirim pesan dan email."
+    },
+    {
+      "lencana": "0",
+      "gelar": "Perlu Latihan Lagi",
+      "pesan": "Ayo ulangi minggu ini. Baca dulu situasinya sebelum membalas."
+    }
+  ],
+  "ringkasan_aturan": [
+    "Chat kerja: jelas, singkat, sesuai waktu, dan tegur secara pribadi.",
+    "Email kerja: subjek menjelaskan isi, salam dan penutup sopan, lampiran bernama jelas.",
+    "Rapat daring: siap sebelum mulai, mikrofon mati saat tidak bicara, dan catat tindak lanjut."
+  ]
+}

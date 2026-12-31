@@ -1,0 +1,103 @@
+{
+  "situasi": [
+    {
+      "id": "s1",
+      "situasi": "Hari pertama, kamu baru dimasukkan ke grup Tim Operasional.",
+      "ruang": "Grup Tim Operasional",
+      "pesan": [
+        "Mbak Sekar: “Selamat datang di grup, [nama]!”"
+      ],
+      "pilihan": [
+        "Memperkenalkan diri: “Selamat pagi, semuanya. Saya [nama], peserta magang baru di Tim Operasional. Mohon bimbingannya.”",
+        "Membalas: “Haiii guys, aku anak magang baru nih, salken yaa”",
+        "Diam saja sampai ada yang menyapa lebih dulu"
+      ],
+      "kunci": 0,
+      "penjelasan": "Perkenalan singkat yang menyebut nama dan peran membantu tim mengenalmu. Gaya bahasa grup kerja lebih rapi daripada grup teman.",
+      "petunjuk_salah": "Grup kerja berbeda dengan grup teman. Pilih yang menyebut nama dan peranmu."
+    },
+    {
+      "id": "s2",
+      "situasi": "Mbak Sekar meminta konfirmasi kehadiran rapat Kamis. Bayu membalas dengan tiga stiker.",
+      "ruang": "Grup Tim Operasional",
+      "pesan": [
+        "Mbak Sekar: “Tolong konfirmasi kehadiran rapat Kamis pukul 10.00, ya.”",
+        "Bayu: [stiker] [stiker] [stiker]"
+      ],
+      "pilihan": [
+        "Membalas: “Baik, Mbak, saya hadir di rapat Kamis pukul 10.00.”",
+        "Ikut mengirim stiker supaya kompak dengan Bayu",
+        "Tidak membalas karena pesannya sudah dibaca"
+      ],
+      "kunci": 0,
+      "penjelasan": "Permintaan konfirmasi perlu jawaban yang jelas. Stiker atau diam membuat pengirim harus menebak.",
+      "petunjuk_salah": "Mbak Sekar butuh jawaban yang jelas. Apakah stiker menjawab pertanyaannya?"
+    },
+    {
+      "id": "s3",
+      "situasi": "Pukul 21.30 kamu baru ingat ada pertanyaan soal tugas besok.",
+      "ruang": "Chat pribadi dengan Mbak Sekar",
+      "pesan": [
+        "Jam di layar: 21.30",
+        "Pesan terakhir: kemarin"
+      ],
+      "pilihan": [
+        "Menulis pertanyaan lengkap dan menjadwalkannya terkirim besok pukul 08.00",
+        "Menelepon Mbak Sekar saat itu juga supaya cepat selesai",
+        "Mengirim “P” berkali-kali sampai dibalas"
+      ],
+      "kunci": 0,
+      "penjelasan": "Di luar jam kerja, hormati waktu istirahat orang lain. Pertanyaan yang lengkap juga lebih cepat dijawab.",
+      "petunjuk_salah": "Sudah malam. Pilih cara yang tidak mengganggu waktu istirahat Mbak Sekar."
+    },
+    {
+      "id": "s4",
+      "situasi": "Kamu salah mengirim berkas pribadi ke grup tim.",
+      "ruang": "Grup Tim Operasional",
+      "pesan": [
+        "Kamu: [berkas] foto_liburan_keluarga.zip",
+        "Status: terkirim 1 menit lalu"
+      ],
+      "pilihan": [
+        "Menghapus pesan untuk semua orang, meminta maaf singkat, lalu mengirim berkas yang benar",
+        "Diam saja dan berharap tidak ada yang melihat",
+        "Menghapus pesan tanpa penjelasan apa pun"
+      ],
+      "kunci": 0,
+      "penjelasan": "Kesalahan kecil wajar. Mengakuinya dengan cepat dan singkat lebih profesional daripada menutupinya.",
+      "petunjuk_salah": "Rekan setim mungkin sudah melihat pesannya. Pilih yang jujur dan menyelesaikan masalah."
+    },
+    {
+      "id": "s5",
+      "situasi": "Bayu mengirim tangkapan layar keluhan klien ke grup teman di luar kantor sambil bercanda.",
+      "ruang": "Grup teman “Geng Kampus”",
+      "pesan": [
+        "Bayu: [tangkapan layar chat klien] “Wkwk klien hari ini rewel banget”"
+      ],
+      "pilihan": [
+        "Mengingatkan Bayu lewat chat pribadi bahwa percakapan klien rahasia dan memintanya menghapus pesan itu",
+        "Ikut menertawakan supaya suasana tetap seru",
+        "Menegur Bayu keras-keras di grup Tim Operasional"
+      ],
+      "kunci": 0,
+      "penjelasan": "Data dan percakapan klien tidak dibagikan ke luar tim. Teguran untuk rekan lebih baik disampaikan secara pribadi.",
+      "petunjuk_salah": "Ada dua hal yang perlu dijaga: rahasia klien dan perasaan Bayu."
+    },
+    {
+      "id": "s6",
+      "situasi": "Seorang rekan membalas dengan nada kasar di grup karena tenggat mepet.",
+      "ruang": "Grup Tim Operasional",
+      "pesan": [
+        "Kak Dimas: “Laporan ini harusnya selesai dari tadi! Siapa yang pegang bagian rekap?!”"
+      ],
+      "pilihan": [
+        "Membalas tenang dan fokus pada solusi: “Siap, Kak. Bagian rekap saya selesai pukul 15.00. Ada yang bisa saya bantu?”",
+        "Membalas dengan nada yang sama: “Santai dong, Kak, bukan cuma saya yang telat!”",
+        "Mengirim meme sindiran soal orang yang suka marah-marah"
+      ],
+      "kunci": 0,
+      "penjelasan": "Di tengah tekanan, balasan yang tenang dan berisi solusi membantu tim bergerak. Membalas emosi dengan emosi memperpanjang masalah.",
+      "petunjuk_salah": "Rekanmu sedang tertekan. Pilih balasan yang membuat pekerjaan bergerak."
+    }
+  ]
+}
